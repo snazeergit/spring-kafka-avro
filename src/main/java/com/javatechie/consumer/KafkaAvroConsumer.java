@@ -15,6 +15,5 @@ public class KafkaAvroConsumer {
         String key = consumerRecord.key();
         Employee employee = consumerRecord.value();
         log.info("Avro message received for key : " + key + " value : " + employee.toString());
-
     }
 }
