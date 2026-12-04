@@ -4,7 +4,6 @@ topic:
 server:
   port: 8181
 
-
 spring:
   kafka:
     bootstrap-servers: "127.0.0.1:9092"
